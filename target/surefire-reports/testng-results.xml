@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results retried="4" ignored="0" total="9" passed="3" failed="2" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[LE_001Test Method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Skipped]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_001Test Method Failure]]>
+    </line>
+    <line>
+      <![CDATA[LE_002Test Method Started]]>
+    </line>
+    <line>
+      <![CDATA[LE_002Test Method Failure]]>
+    </line>
+    <line>
+      <![CDATA[createUserTest Method Started]]>
+    </line>
+    <line>
+      <![CDATA[createUserTest Method Successfully Executed]]>
+    </line>
+    <line>
+      <![CDATA[deleteModiferTest Method Started]]>
+    </line>
+    <line>
+      <![CDATA[deleteModiferTest Method Successfully Executed]]>
+    </line>
+    <line>
+      <![CDATA[modifyUserTest Method Started]]>
+    </line>
+    <line>
+      <![CDATA[modifyUserTest Method Successfully Executed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-11-21T16:47:45 IST" name="Surefire suite" finished-at="2025-11-21T16:49:27 IST" duration-ms="102356">
+    <groups>
+      <group name="Sanity">
+        <method signature="TC_001Test.LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" name="LE_001" class="TestCaseRepo.TC_001Test"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC_002Test.LE_002()[pri:0, instance:TestCaseRepo.TC_002Test@2a32de6c]" name="LE_002" class="TestCaseRepo.TC_002Test"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="TC_001Test.LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" name="LE_001" class="TestCaseRepo.TC_001Test"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-11-21T16:47:45 IST" name="Surefire test" finished-at="2025-11-21T16:49:27 IST" duration-ms="102356">
+      <class name="TestData.TestNG">
+        <test-method signature="createUser()[pri:0, instance:TestData.TestNG@7692d9cc]" started-at="2025-11-21T16:49:27 IST" name="createUser" finished-at="2025-11-21T16:49:27 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[createUserTest Method Started]]>
+            </line>
+            <line>
+              <![CDATA[createUserTest Method Successfully Executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method signature="deleteModifer()[pri:0, instance:TestData.TestNG@7692d9cc]" started-at="2025-11-21T16:49:27 IST" name="deleteModifer" finished-at="2025-11-21T16:49:27 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[deleteModiferTest Method Started]]>
+            </line>
+            <line>
+              <![CDATA[deleteModiferTest Method Successfully Executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteModifer -->
+        <test-method signature="modifyUser()[pri:0, instance:TestData.TestNG@7692d9cc]" started-at="2025-11-21T16:49:27 IST" name="modifyUser" finished-at="2025-11-21T16:49:27 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[modifyUserTest Method Started]]>
+            </line>
+            <line>
+              <![CDATA[modifyUserTest Method Successfully Executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyUser -->
+      </class> <!-- TestData.TestNG -->
+      <class name="TestCaseRepo.TC_001Test">
+        <test-method is-config="true" signature="createDBConnection()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:47:45 IST" name="createDBConnection" finished-at="2025-11-21T16:47:45 IST" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDBConnection -->
+        <test-method is-config="true" signature="browserLanch(java.lang.String)[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:47:45 IST" name="browserLanch" finished-at="2025-11-21T16:47:50 IST" duration-ms="4252" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLanch -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:47:50 IST" name="loginOperation" finished-at="2025-11-21T16:47:54 IST" duration-ms="4292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:47:54 IST" name="LE_001" finished-at="2025-11-21T16:48:04 IST" duration-ms="9469" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:31)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001Test Method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test Method Skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:04 IST" name="logoutOperation" finished-at="2025-11-21T16:48:06 IST" duration-ms="2313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:06 IST" name="loginOperation" finished-at="2025-11-21T16:48:10 IST" duration-ms="4187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:10 IST" name="LE_001" finished-at="2025-11-21T16:48:19 IST" duration-ms="9371" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:31)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001Test Method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test Method Skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:19 IST" name="logoutOperation" finished-at="2025-11-21T16:48:22 IST" duration-ms="2423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:22 IST" name="loginOperation" finished-at="2025-11-21T16:48:26 IST" duration-ms="3997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:26 IST" name="LE_001" finished-at="2025-11-21T16:48:35 IST" duration-ms="8863" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.fail(Assert.java:116)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:31)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001Test Method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test Method Skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:35 IST" name="logoutOperation" finished-at="2025-11-21T16:48:37 IST" duration-ms="2506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:37 IST" name="loginOperation" finished-at="2025-11-21T16:48:41 IST" duration-ms="4016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method retried="true" signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:41 IST" name="LE_001" finished-at="2025-11-21T16:48:50 IST" duration-ms="8994" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 
+at org.testng.AssertJUnit.fail(AssertJUnit.java:65)
+at org.testng.AssertJUnit.fail(AssertJUnit.java:70)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:33)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001Test Method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test Method Skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:50 IST" name="logoutOperation" finished-at="2025-11-21T16:48:53 IST" duration-ms="2340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:53 IST" name="loginOperation" finished-at="2025-11-21T16:48:57 IST" duration-ms="4008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_001()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:48:57 IST" name="LE_001" finished-at="2025-11-21T16:49:06 IST" duration-ms="8961" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 
+at org.testng.AssertJUnit.fail(AssertJUnit.java:65)
+at org.testng.AssertJUnit.fail(AssertJUnit.java:70)
+at TestCaseRepo.TC_001Test.LE_001(TC_001Test.java:33)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_001Test Method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_001Test Method Failure]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_001 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:49:06 IST" name="logoutOperation" finished-at="2025-11-21T16:49:08 IST" duration-ms="2275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:49:08 IST" name="closeBrowser" finished-at="2025-11-21T16:49:08 IST" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeDBConnection()[pri:0, instance:TestCaseRepo.TC_001Test@22635ba0]" started-at="2025-11-21T16:49:08 IST" name="closeDBConnection" finished-at="2025-11-21T16:49:08 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDBConnection -->
+      </class> <!-- TestCaseRepo.TC_001Test -->
+      <class name="TestCaseRepo.TC_002Test">
+        <test-method is-config="true" signature="browserLanch(java.lang.String)[pri:0, instance:TestCaseRepo.TC_002Test@2a32de6c]" started-at="2025-11-21T16:49:08 IST" name="browserLanch" finished-at="2025-11-21T16:49:11 IST" duration-ms="2844" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLanch -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:TestCaseRepo.TC_002Test@2a32de6c]" started-at="2025-11-21T16:49:11 IST" name="loginOperation" finished-at="2025-11-21T16:49:15 IST" duration-ms="4252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_002()[pri:0, instance:TestCaseRepo.TC_002Test@2a32de6c]" started-at="2025-11-21T16:49:15 IST" name="LE_002" finished-at="2025-11-21T16:49:25 IST" duration-ms="9074" status="FAIL">
+          <exception class="java.io.FileNotFoundException">
+            <message>
+              <![CDATA[‪.\src\test\resources\TestData\VTiger_TestData.properties (The system cannot find the path specified)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.io.FileNotFoundException: ‪.\src\test\resources\TestData\VTiger_TestData.properties (The system cannot find the path specified)
+at java.base/java.io.FileInputStream.open0(Native Method)
+at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+at GenericeUtility.ExcelUtility.getSingleCelldataFromExcel(ExcelUtility.java:18)
+at TestCaseRepo.TC_002Test.LE_002(TC_002Test.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.io.FileNotFoundException -->
+          <reporter-output>
+            <line>
+              <![CDATA[LE_002Test Method Started]]>
+            </line>
+            <line>
+              <![CDATA[LE_002Test Method Failure]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_002 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_002Test@2a32de6c]" started-at="2025-11-21T16:49:25 IST" name="logoutOperation" finished-at="2025-11-21T16:49:27 IST" duration-ms="2278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestCaseRepo.TC_002Test@2a32de6c]" started-at="2025-11-21T16:49:27 IST" name="closeBrowser" finished-at="2025-11-21T16:49:27 IST" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeDBConnection()[pri:0, instance:TestCaseRepo.TC_002Test@2a32de6c]" started-at="2025-11-21T16:49:27 IST" name="closeDBConnection" finished-at="2025-11-21T16:49:27 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDBConnection -->
+      </class> <!-- TestCaseRepo.TC_002Test -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

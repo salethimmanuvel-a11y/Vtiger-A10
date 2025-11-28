@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+<groups>
+<run>
+<include name="Smoke"/>
+</run>
+</groups>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="TestCaseRepo.TC_006"/>
+      <class name="TestCaseRepo.TC_005"/>
+      <class name="TestCaseRepo.TC_004"/>
+      <class name="TestCaseRepo.TC_002"/>
+      <class name="TestCaseRepo.TC_001"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

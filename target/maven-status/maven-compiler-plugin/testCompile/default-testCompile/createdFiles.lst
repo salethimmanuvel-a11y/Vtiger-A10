@@ -1,0 +1,15 @@
+TestData\HardAssertion.class
+TestCaseRepo\TC_003.class
+TestData\LanchingFacebookEmailTextfiled.class
+TestData\ItachiUchica.class
+TestData\FetchingArryList.class
+TestData\Itachi.class
+TestData\TestNG.class
+TestCaseRepo\TC_004.class
+TestData\FetchingDataFromProperities.class
+TestData\FetchingMulitipleDataFarmExcelFile.class
+TestCaseRepo\TC_005.class
+TestData\SoftAssertion.class
+TestData\ObitoUchica.class
+TestData\WritingDataToExcelFile.class
+TestCaseRepo\TC_006.class
